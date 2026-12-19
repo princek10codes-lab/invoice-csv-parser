@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 successful and 0 failed,160 successful and 0 failed,PASS,evidence/test1_normal_input.png
+T02,Missing or empty input,Clear error message for missing input file,Error displayed: Input file not found,PASS,evidence/test3_missing_file.png
+T03,Constraint violation,Invalid quantity row should be rejected,0 successful and 1 failed,PASS,evidence/test2_invalid_data.png
